@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "What happens to my data if I cancel?",
     answer:
-      "You can export all your data as CSV or JSON at any time from the dashboard. After cancellation, your analytics data is retained for 30 days during which you can still export, then permanently deleted. Account data is deleted within 90 days unless legal retention duties apply.",
+      "You can export all your data as CSV or JSON at any time from the dashboard. After you cancel Pro, your full history is kept for 30 more days so you can still export it. After that the Free plan's 30-day retention applies and older analytics data is permanently deleted. Account data is deleted within 90 days unless legal retention duties apply.",
   },
 ];
 
