@@ -12,7 +12,7 @@ const features = [
   {
     number: "02",
     title: "Privacy by Design",
-    description: "No cookies, no fingerprinting. IP addresses are anonymized before storage. Designed to meet GDPR, CCPA, and PECR requirements.",
+    description: "No cookies, nothing stored on the device, a daily-rotating anonymous hash instead of IDs. IP addresses are anonymized before storage. Designed to meet GDPR, CCPA, and PECR requirements.",
     stats: { value: "0 cookies", label: "ever set" },
   },
   {

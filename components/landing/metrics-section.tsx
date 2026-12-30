@@ -298,7 +298,7 @@ export function MetricsSection() {
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
           <span>No cookies</span>
-          <span>No fingerprinting</span>
+          <span>Nothing stored on the device</span>
           <span>No user profiles</span>
           <span>IP anonymization</span>
           <span className="text-foreground">Built for GDPR · CCPA · PECR</span>

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     default: 'Trackspire — Privacy-First Web Analytics',
     template: '%s — Trackspire',
   },
-  description: 'Open-source, privacy-first web analytics. No cookies, no fingerprinting, no user profiles. Built for GDPR-friendly analytics. Embed in 30 seconds.',
+  description: 'Open-source, privacy-first web analytics. No cookies, nothing stored on the device, no user profiles. Built for GDPR-friendly analytics. Embed in 30 seconds.',
   keywords: ['web analytics', 'privacy analytics', 'GDPR analytics', 'cookie-free analytics', 'open source analytics', 'no cookies', 'trackspire'],
   authors: [{ name: 'Luka Dev Studio', url: SITE_URL }],
   creator: 'Luka Dev Studio',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: 'Trackspire',
     title: 'Trackspire — Privacy-First Web Analytics',
-    description: 'Open-source, privacy-first web analytics. No cookies, no fingerprinting. Built for GDPR-friendly analytics. Embed in 30 seconds.',
+    description: 'Open-source, privacy-first web analytics. No cookies, nothing stored on the device. Built for GDPR-friendly analytics. Embed in 30 seconds.',
     images: [
       {
         url: '/og-image.png',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Trackspire — Privacy-First Web Analytics',
-    description: 'Open-source, privacy-first web analytics. No cookies, no fingerprinting. Built for GDPR-friendly analytics. Embed in 30 seconds.',
+    description: 'Open-source, privacy-first web analytics. No cookies, nothing stored on the device. Built for GDPR-friendly analytics. Embed in 30 seconds.',
     images: ['/og-image.png'],
     creator: '@trackspire',
   },

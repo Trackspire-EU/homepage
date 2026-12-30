@@ -247,7 +247,7 @@ export function HeroSection() {
         <div className="max-w-[1400px] mx-auto flex items-start gap-10 lg:gap-20">
           {[
             { value: "< 2 KB", label: "script size, gzipped" },
-            { value: "0 cookies", label: "zero tracking identifiers" },
+            { value: "0 cookies", label: "no persistent identifiers" },
             { value: "< 10 ms", label: "avg tracking overhead" },
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col gap-2">

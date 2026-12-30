@@ -7,7 +7,7 @@ const securityFeatures = [
   {
     icon: Cookie,
     title: "Zero cookies",
-    description: "No cookies set. Built to work without a consent banner.",
+    description: "No cookies set. Designed so that no consent banner is needed for analytics; check your own setup.",
     image: "/images/isolated.jpg",
   },
   {
@@ -18,8 +18,8 @@ const securityFeatures = [
   },
   {
     icon: Lock,
-    title: "No fingerprinting",
-    description: "No browser or device fingerprinting techniques used.",
+    title: "Nothing stored on the device",
+    description: "No IDs in cookies or browser storage. Visitors are counted by a daily-rotating anonymous hash, with no cross-day tracking.",
     image: "/images/audit.jpg",
   },
   {

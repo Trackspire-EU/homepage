@@ -7,12 +7,12 @@ const faqs = [
   {
     question: "How does Trackspire work without cookies?",
     answer:
-      "Instead of storing identifiers on devices, Trackspire derives a daily-rotating, anonymized hash from the visitor's IP address and User-Agent string. The raw values are never stored. The hash resets every 24 hours, making it technically impossible to track individual users across sessions.",
+      "Instead of storing identifiers on devices, Trackspire derives a daily-rotating, anonymized hash from the visitor's IP address and User-Agent string. The raw values are never stored. With “Salt User IDs” on (the default for new sites) the hash changes every UTC day, so a visitor counts once per day and is not recognised across days.",
   },
   {
     question: "Is Trackspire built for GDPR, CCPA, and PECR?",
     answer:
-      "Trackspire is designed for privacy-friendly analytics: no cookies, no persistent identifiers, and no raw IP storage. Whether a cookie banner or other obligations apply to your site depends on your own setup, so please check with your data protection officer or legal counsel. We provide a data processing agreement (DPA) on request.",
+      "Trackspire is designed for privacy-friendly analytics: no cookies, no persistent identifiers (the visitor hash rotates daily), and no raw IP storage. Whether a cookie banner or other obligations apply to your site depends on your own setup, so please check with your data protection officer or legal counsel. We provide a data processing agreement (DPA) on request.",
   },
   {
     question: "What data do you actually collect?",
