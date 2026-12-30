@@ -213,7 +213,15 @@ export default function DpaPage() {
       <ul>
         <li>
           <strong>ZAP-Hosting GmbH &amp; Co. KG</strong> — Server-Hosting der API, der
-          Datenbank und der Verarbeitung der Analysedaten (Deutschland)
+          Datenbank und der Verarbeitung der Analysedaten sowie Speicherung der Backups
+          (Deutschland)
+        </li>
+        <li>
+          <strong>Functional Software, Inc. (Sentry)</strong> — Fehlerüberwachung des
+          Dashboards (technische Fehlerberichte, Speicherung in der EU-Region des
+          Anbieters; ohne Session Replay und ohne Weiterleitung von Konsolenausgaben;
+          Übermittlung in die USA auf Grundlage des EU-US Data Privacy Framework und von
+          Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO)
         </li>
       </ul>
       <p>
@@ -261,6 +269,7 @@ export default function DpaPage() {
           (Grafana) auf eigenen Servern
         </li>
         <li>Pufferung eingehender Ereignisse in einer Warteschlange bei Lastspitzen</li>
+        <li>Regelmäßige Backups beim Hosting-Anbieter in Deutschland</li>
       </ul>
 
       <h3>Verfahren zur regelmäßigen Überprüfung</h3>

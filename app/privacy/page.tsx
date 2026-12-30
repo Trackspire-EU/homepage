@@ -122,15 +122,10 @@ export default function PrivacyPage() {
           <strong>ZAP-Hosting GmbH &amp; Co. KG</strong> — Server-Hosting (Deutschland)
         </li>
         <li>
-          <strong>Functional Software, Inc. (Sentry)</strong> — Fehlerüberwachung unserer
-          API und des Dashboards (technische Fehlerberichte, Speicherung in der
+          <strong>Functional Software, Inc. (Sentry)</strong> — Fehlerüberwachung des
+          Dashboards (technische Fehlerberichte, Speicherung in der
           EU-Region des Anbieters). Bildschirmaufzeichnungen (Session Replay) setzen wir
           nicht ein.
-        </li>
-        <li>
-          <strong>Telegram Messenger Inc.</strong> — Zustellung interner
-          Fehlerbenachrichtigungen an unser Betriebsteam (technische Fehlermeldungen samt
-          Kontext der fehlgeschlagenen Anfrage)
         </li>
         <li>
           <strong>Google Ireland Limited</strong> und <strong>GitHub, Inc.</strong> — nur
