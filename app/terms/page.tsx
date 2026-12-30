@@ -25,8 +25,7 @@ export default function TermsPage() {
         stellt dem Kunden einen Zugang zur Plattform sowie ein JavaScript-Tracking-Script
         bereit, das auf den Websites des Kunden eingebunden werden kann, um anonyme
         Nutzungsdaten zu erfassen und auszuwerten. Der Funktionsumfang richtet sich nach
-        dem jeweiligen Tarif (Free, Pro). Die Self-Hosted-Variante wird unter einer
-        Open-Source-Lizenz bereitgestellt und ist nicht Gegenstand dieser AGB.
+        dem jeweiligen Tarif (Free, Pro).
       </p>
 
       <h2>3. Vertragsschluss</h2>

@@ -210,7 +210,7 @@ export function IntegrationsSection() {
         }`}>
           <div className="flex flex-wrap gap-12">
             {[
-              { value: "< 2 KB", label: "Script size" },
+              { value: "< 9 KB", label: "Script size, gzipped" },
               { value: "0 deps", label: "Zero dependencies" },
               { value: "Async", label: "Non-blocking load" },
             ].map((stat) => (

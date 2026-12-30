@@ -12,17 +12,12 @@ const faqs = [
   {
     question: "Is Trackspire built for GDPR, CCPA, and PECR?",
     answer:
-      "Trackspire is designed for privacy-friendly analytics: no cookies, no persistent identifiers (the visitor hash rotates daily), and no raw IP storage. Whether a cookie banner or other obligations apply to your site depends on your own setup, so please check with your data protection officer or legal counsel. We provide a data processing agreement (DPA) on request.",
+      "Trackspire is designed for privacy-friendly analytics: no cookies, no persistent identifiers (the visitor hash rotates daily), and no raw IP storage. Whether a cookie banner or other obligations apply to your site depends on your own setup, so please check with your data protection officer or legal counsel. Our data processing agreement (DPA) applies automatically and is published at trackspire.eu/dpa.",
   },
   {
     question: "What data do you actually collect?",
     answer:
-      "Page URL, referrer, browser family, OS, device type, screen size, approximate location (country, region and city, looked up from the IP address on our own servers — the IP itself is never stored raw or sent to a third party), and custom events you explicitly define. No email addresses, no names, no persistent IDs. Because the daily hash is derived from IP address and User-Agent, we treat this data as personal data under the GDPR and process it on your behalf.",
-  },
-  {
-    question: "Can I self-host Trackspire?",
-    answer:
-      "Yes. Trackspire is fully open source. A single `docker compose up` gets you a production-ready instance in under 10 minutes. You own all data, choose your own storage region, and there is no vendor lock-in.",
+      "Page URL, referrer, browser family, OS, device type, screen size, approximate location (country, region and city, looked up from the IP address on our own servers — the IP itself is never stored raw; requests reach us through our CDN provider Cloudflare), and custom events you explicitly define. No email addresses, no names, no persistent IDs. Because the daily hash is derived from IP address and User-Agent, we treat this data as personal data under the GDPR and process it on your behalf.",
   },
   {
     question: "How do I migrate from Google Analytics?",

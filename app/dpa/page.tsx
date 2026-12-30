@@ -151,8 +151,9 @@ export default function DpaPage() {
           Art. 33(3) GDPR insofar as it is available.
         </li>
         <li>
-          The data is processed in the European Union. Processing in a third country only
-          takes place if the requirements of Art. 44 et seq. GDPR are met.
+          The data is stored in the European Union. Processing in a third country, in
+          particular by the sub-processors listed in Annex 1, only takes place if the
+          requirements of Art. 44 et seq. GDPR are met.
         </li>
       </ul>
 
@@ -229,6 +230,23 @@ export default function DpaPage() {
           Session Replay and without forwarding console output; transfer to the USA based on
           the EU-US Data Privacy Framework and standard contractual clauses under
           Art. 46(2)(c) GDPR)
+        </li>
+        <li>
+          <strong>Cloudflare, Inc.</strong> — content delivery network and DDoS protection
+          in front of the API (api.trackspire.eu). Every tracking request, including the
+          visitor’s IP address, user agent and event data, passes through Cloudflare, which
+          terminates the TLS connection and forwards the request to the Processor’s servers.
+          Requests are handled in the Cloudflare data centre closest to the visitor, which can
+          be outside the EU. Transfer to the USA and other third countries based on the EU-US
+          Data Privacy Framework and standard contractual clauses under Art. 46(2)(c) GDPR.
+        </li>
+        <li>
+          <strong>Vercel Inc.</strong> — hosting and delivery of the dashboard
+          (app.trackspire.eu), including publicly shared dashboards. Vercel processes
+          connection data of dashboard users; analytics data is loaded by the dashboard
+          directly from the API and not stored at Vercel. Transfer to the USA based on the
+          EU-US Data Privacy Framework and standard contractual clauses under
+          Art. 46(2)(c) GDPR.
         </li>
       </ul>
       <p>

@@ -16,8 +16,8 @@ const features = [
     description: "Query your analytics data programmatically via our API."
   },
   {
-    title: "Open source",
-    description: "Full source on GitHub. Audit, fork, or self-host freely."
+    title: "Open-source SDKs",
+    description: "Browser, Node.js and React Native SDKs on GitHub."
   },
 ];
 
