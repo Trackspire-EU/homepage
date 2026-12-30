@@ -140,7 +140,7 @@ export default function TermsPage() {
         Websites sowie für die Information seiner eigenen Nutzer nach der DSGVO
         verantwortlich. Der Anbieter verarbeitet die über das Tracking-Script erfassten
         Daten als Auftragsverarbeiter gemäß Art. 28 DSGVO. Der{" "}
-        <a href="/dpa">Auftragsverarbeitungsvertrag (AVV)</a> ist Bestandteil dieses
+        <a href="/dpa">Auftragsverarbeitungsvertrag (AVV, englischsprachig)</a> ist Bestandteil dieses
         Vertrags.
         Einzelheiten zur Verarbeitung eigener Daten des Anbieters finden sich in der{" "}
         <a href="/privacy">Datenschutzerklärung</a>.

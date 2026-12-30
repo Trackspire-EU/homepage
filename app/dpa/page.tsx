@@ -2,281 +2,272 @@ import { LegalLayout } from "@/components/legal/legal-layout";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Auftragsverarbeitungsvertrag (AVV) — Trackspire",
+  title: "Data Processing Agreement (DPA) — Trackspire",
   description:
-    "Auftragsverarbeitungsvertrag nach Art. 28 DSGVO zwischen Trackspire und seinen Kunden.",
+    "Data processing agreement under Art. 28 GDPR between Trackspire and its customers.",
   robots: { index: false },
 };
 
 export default function DpaPage() {
   return (
-    <LegalLayout title="Auftragsverarbeitungsvertrag (AVV)" lastUpdated="Dezember 2026">
+    <LegalLayout
+      title="Data Processing Agreement (DPA)"
+      lastUpdated="December 2026"
+      lastUpdatedLabel="Last updated"
+    >
       <p>
-        Vertrag zur Auftragsverarbeitung nach Art. 28 Abs. 3 DSGVO zwischen dem Kunden als
-        Verantwortlichem (nachfolgend „Auftraggeber“) und Luka Dev Studio, Inh. Luka
-        Liebenthal, Koppenstraße 13, 31785 Hameln (nachfolgend „Auftragnehmer“).
+        Agreement on the processing of personal data on behalf of a controller under
+        Art. 28(3) GDPR between the customer as controller (hereinafter the “Controller”)
+        and Luka Dev Studio, owner Luka Liebenthal, Koppenstraße 13, 31785 Hameln, Germany
+        (hereinafter the “Processor”).
       </p>
 
-      <h2>1. Abschluss und Geltung</h2>
+      <h2>1. Conclusion and scope</h2>
       <p>
-        Dieser Vertrag gilt für alle Kunden, die Trackspire auf eigenen Websites oder Apps
-        einsetzen und dabei personenbezogene Daten ihrer Besucher verarbeiten lassen. Er
-        wird mit der Registrierung bzw. mit der ersten Einbindung des Tracking-Scripts oder
-        eines SDKs Bestandteil des Nutzungsvertrags nach den{" "}
-        <a href="/terms">AGB</a> und in elektronischem Format geschlossen
-        (Art. 28 Abs. 9 DSGVO). Auf Wunsch stellt der Auftragnehmer eine vom Auftragnehmer
-        unterzeichnete Fassung zur Verfügung; Anfragen an{" "}
+        This agreement applies to all customers who use Trackspire on their own websites or
+        apps and thereby have personal data of their visitors processed. It becomes part of
+        the service agreement under the <a href="/terms">Terms of Service</a> upon
+        registration or upon first embedding the tracking script or an SDK, and is concluded
+        in electronic form (Art. 28(9) GDPR). On request, the Processor provides a version
+        signed by the Processor; requests to{" "}
         <a href="mailto:info@luka-lta.dev">info@luka-lta.dev</a>.
       </p>
       <p>
-        Die Laufzeit dieses Vertrags entspricht der Laufzeit des Nutzungsvertrags. Bei
-        Widersprüchen zwischen diesem Vertrag und den AGB geht dieser Vertrag in Fragen
-        des Datenschutzes vor.
+        The term of this agreement corresponds to the term of the service agreement. In the
+        event of conflicts between this agreement and the Terms of Service, this agreement
+        prevails in matters of data protection.
       </p>
 
-      <h2>2. Gegenstand, Art und Zweck der Verarbeitung</h2>
+      <h2>2. Subject matter, nature and purpose of the processing</h2>
       <p>
-        Der Auftragnehmer stellt dem Auftraggeber die Web-Analytics-Plattform Trackspire
-        bereit. Dazu erhebt er über das vom Auftraggeber eingebundene Tracking-Script bzw.
-        SDK Nutzungsdaten der Besucher des Auftraggebers, speichert sie, bereitet sie
-        statistisch auf und stellt sie dem Auftraggeber im Dashboard, per API, per Export
-        und in Berichten bereit. Zweck ist ausschließlich die Reichweiten- und
-        Nutzungsanalyse für den Auftraggeber.
+        The Processor provides the Controller with the web analytics platform Trackspire. To
+        this end, it collects usage data of the Controller’s visitors through the tracking
+        script or SDK embedded by the Controller, stores it, processes it statistically and
+        makes it available to the Controller in the dashboard, via API, via export and in
+        reports. The sole purpose is reach and usage analysis for the Controller.
       </p>
 
-      <h3>2.1 Kategorien betroffener Personen</h3>
+      <h3>2.1 Categories of data subjects</h3>
       <ul>
-        <li>Besucher der Websites und Nutzer der Apps des Auftraggebers</li>
+        <li>Visitors to the Controller’s websites and users of the Controller’s apps</li>
         <li>
-          Soweit der Auftraggeber eigene Nutzerkennungen übermittelt: registrierte Nutzer
-          des Auftraggebers
+          Where the Controller transmits its own user identifiers: registered users of the
+          Controller
         </li>
       </ul>
 
-      <h3>2.2 Arten personenbezogener Daten</h3>
+      <h3>2.2 Types of personal data</h3>
       <ul>
         <li>
-          Seitenaufrufe: Hostname, Pfad, Seitentitel, Referrer, Kanal, auf Wunsch des
-          Auftraggebers URL-Parameter
+          Page views: hostname, path, page title, referrer, channel and, if enabled by the
+          Controller, URL parameters
         </li>
         <li>
-          Geräte- und Browserdaten: Browser und Version, Betriebssystem und Version,
-          Gerätetyp, Bildschirmgröße, Sprache, Zeitzone
+          Device and browser data: browser and version, operating system and version, device
+          type, screen size, language, time zone
         </li>
         <li>
-          Ungefährer Standort (Land, Region, Stadt, ungefähre Koordinaten), lokal aus der
-          IP-Adresse ermittelt
+          Approximate location (country, region, city, approximate coordinates), determined
+          locally from the IP address
         </li>
         <li>
-          IP-Adresse: wird zur Verarbeitung der Anfrage, zur Standortbestimmung, zur
-          Bot-Erkennung und zur Bildung einer täglich wechselnden Besucherkennung genutzt
-          und nicht im Klartext gespeichert. Ist die IP-Erfassung für eine Website aktiv,
-          wird nur ein mit einem täglich wechselnden Salt gebildeter Hashwert gespeichert.
+          IP address: used to process the request, to determine the location, to detect bots
+          and to derive a daily rotating visitor identifier, and not stored in plain text. If
+          IP collection is enabled for a website, only a hash created with a daily rotating
+          salt is stored.
         </li>
-        <li>Sitzungs- und Besucherkennungen (pseudonym, täglich wechselnd)</li>
-        <li>Ladezeiten und Web Vitals (LCP, CLS, INP, FCP, TTFB)</li>
+        <li>Session and visitor identifiers (pseudonymous, rotating daily)</li>
+        <li>Load times and Web Vitals (LCP, CLS, INP, FCP, TTFB)</li>
         <li>
-          Interaktionen, soweit vom Auftraggeber aktiviert: Klicks (auch als Heatmap),
-          ausgehende Links, Kopieraktionen, Formularinteraktionen
-        </li>
-        <li>
-          Benutzerdefinierte Ereignisse und deren Eigenschaften sowie Nutzerkennungen, die
-          der Auftraggeber selbst übermittelt
+          Interactions, if enabled by the Controller: clicks (including as a heatmap),
+          outbound links, copy actions, form interactions
         </li>
         <li>
-          Bei erkannten Bots: User-Agent, ASN und technische Merkmale der Anfrage
+          Custom events and their properties, as well as user identifiers transmitted by the
+          Controller itself
         </li>
+        <li>For detected bots: user agent, ASN and technical characteristics of the request</li>
       </ul>
       <p>
-        Der Auftraggeber übermittelt keine besonderen Kategorien personenbezogener Daten
-        (Art. 9 DSGVO) und keine Klarnamen, E-Mail-Adressen oder vergleichbar direkt
-        identifizierenden Daten in Ereignissen, Eigenschaften, URLs oder Nutzerkennungen.
+        The Controller does not transmit special categories of personal data (Art. 9 GDPR)
+        and does not transmit real names, email addresses or comparably directly identifying
+        data in events, properties, URLs or user identifiers.
       </p>
 
-      <h2>3. Weisungen</h2>
+      <h2>3. Instructions</h2>
       <p>
-        Der Auftragnehmer verarbeitet die Daten nur auf dokumentierte Weisung des
-        Auftraggebers, es sei denn, er ist nach dem Recht der Union oder eines
-        Mitgliedstaats zur Verarbeitung verpflichtet; in diesem Fall teilt er dem
-        Auftraggeber diese Anforderungen vor der Verarbeitung mit, sofern das Recht dies
-        nicht verbietet. Die Weisungen ergeben sich aus diesem Vertrag, den AGB und den
-        Einstellungen, die der Auftraggeber in der Plattform vornimmt (z. B.
-        Tracking-Optionen, Aufbewahrung, Löschung). Weitere Weisungen erteilt der
-        Auftraggeber in Textform an{" "}
+        The Processor processes the data only on documented instructions from the
+        Controller, unless required to do so by Union or Member State law; in such a case,
+        the Processor informs the Controller of that legal requirement before processing,
+        unless that law prohibits such information. The instructions result from this
+        agreement, the Terms of Service and the settings the Controller makes in the platform
+        (e.g. tracking options, retention, deletion). The Controller issues further
+        instructions in text form to{" "}
         <a href="mailto:info@luka-lta.dev">info@luka-lta.dev</a>.
       </p>
       <p>
-        Hält der Auftragnehmer eine Weisung für rechtswidrig, informiert er den
-        Auftraggeber unverzüglich und darf die Ausführung bis zur Bestätigung oder
-        Änderung aussetzen.
+        If the Processor considers an instruction to be unlawful, it informs the Controller
+        without undue delay and may suspend its execution until it is confirmed or changed.
       </p>
 
-      <h2>4. Pflichten des Auftragnehmers</h2>
+      <h2>4. Obligations of the Processor</h2>
       <ul>
         <li>
-          Personen, die Zugang zu den Daten haben, sind zur Vertraulichkeit verpflichtet
-          oder unterliegen einer gesetzlichen Verschwiegenheitspflicht.
+          Persons with access to the data have committed themselves to confidentiality or are
+          under an appropriate statutory obligation of confidentiality.
         </li>
         <li>
-          Der Auftragnehmer trifft die technischen und organisatorischen Maßnahmen nach
-          Art. 32 DSGVO aus Anlage 2. Er darf sie weiterentwickeln, solange das
-          Schutzniveau nicht unterschritten wird.
+          The Processor takes the technical and organisational measures under Art. 32 GDPR set
+          out in Annex 2. It may develop them further as long as the level of protection is
+          not reduced.
         </li>
         <li>
-          Er unterstützt den Auftraggeber bei der Beantwortung von Anträgen betroffener
-          Personen (Art. 12–23 DSGVO). Die Plattform bietet dafür eine Funktion zum
-          Löschen einzelner Besucher. Wendet sich eine betroffene Person direkt an den
-          Auftragnehmer, leitet er die Anfrage an den Auftraggeber weiter.
+          It assists the Controller in responding to requests from data subjects
+          (Art. 12–23 GDPR). The platform provides a function for deleting individual
+          visitors for this purpose. If a data subject contacts the Processor directly, the
+          Processor forwards the request to the Controller.
         </li>
         <li>
-          Er unterstützt den Auftraggeber bei den Pflichten aus Art. 32–36 DSGVO
-          (Sicherheit, Meldungen, Datenschutz-Folgenabschätzung, Konsultation).
+          It assists the Controller in meeting the obligations under Art. 32–36 GDPR
+          (security, notifications, data protection impact assessment, prior consultation).
         </li>
         <li>
-          Verletzungen des Schutzes personenbezogener Daten meldet er dem Auftraggeber
-          unverzüglich, möglichst innerhalb von 48 Stunden nach Kenntnis, mit den
-          Angaben nach Art. 33 Abs. 3 DSGVO, soweit sie vorliegen.
+          It notifies the Controller of personal data breaches without undue delay, where
+          possible within 48 hours of becoming aware of them, with the information under
+          Art. 33(3) GDPR insofar as it is available.
         </li>
         <li>
-          Die Daten werden in der Europäischen Union verarbeitet. Eine Verarbeitung in
-          einem Drittland erfolgt nur, wenn die Voraussetzungen der Art. 44 ff. DSGVO
-          erfüllt sind.
+          The data is processed in the European Union. Processing in a third country only
+          takes place if the requirements of Art. 44 et seq. GDPR are met.
         </li>
       </ul>
 
-      <h2>5. Unterauftragsverarbeiter</h2>
+      <h2>5. Sub-processors</h2>
       <p>
-        Der Auftraggeber erteilt die allgemeine Genehmigung, Unterauftragsverarbeiter
-        einzusetzen. Die bei Vertragsschluss eingesetzten Unterauftragsverarbeiter sind in
-        Anlage 1 aufgeführt und gelten als genehmigt. Der Auftragnehmer informiert den
-        Auftraggeber mindestens 14 Tage vor dem Einsatz eines neuen oder dem Austausch
-        eines bestehenden Unterauftragsverarbeiters per E-Mail. Der Auftraggeber kann
-        innerhalb dieser Frist aus wichtigem datenschutzrechtlichem Grund widersprechen.
-        Können sich die Parteien nicht einigen, kann der Auftraggeber den Vertrag
-        außerordentlich kündigen.
+        The Controller grants general authorisation to engage sub-processors. The
+        sub-processors engaged at the time the agreement is concluded are listed in Annex 1
+        and are deemed approved. The Processor informs the Controller by email at least 14
+        days before engaging a new sub-processor or replacing an existing one. The Controller
+        may object within this period for an important reason relating to data protection.
+        If the parties cannot reach an agreement, the Controller may terminate the agreement
+        for cause.
       </p>
       <p>
-        Der Auftragnehmer legt jedem Unterauftragsverarbeiter vertraglich dieselben
-        Datenschutzpflichten auf, die sich aus diesem Vertrag ergeben (Art. 28 Abs. 4
-        DSGVO).
+        The Processor imposes on each sub-processor by contract the same data protection
+        obligations as set out in this agreement (Art. 28(4) GDPR).
       </p>
 
-      <h2>6. Nachweise und Kontrollen</h2>
+      <h2>6. Evidence and audits</h2>
       <p>
-        Der Auftragnehmer stellt dem Auftraggeber auf Anfrage die Informationen zur
-        Verfügung, die zum Nachweis der Einhaltung dieses Vertrags erforderlich sind. Der
-        Auftraggeber kann Überprüfungen, einschließlich Inspektionen, selbst oder durch
-        einen zur Verschwiegenheit verpflichteten Prüfer durchführen. Inspektionen sind
-        mit angemessener Frist, in der Regel 14 Tagen, anzukündigen, finden zu üblichen
-        Geschäftszeiten statt und dürfen den Betrieb nicht unverhältnismäßig stören.
-        Vorrangig erfolgt der Nachweis durch schriftliche Auskünfte und Dokumentation.
+        On request, the Processor makes available to the Controller the information necessary
+        to demonstrate compliance with this agreement. The Controller may carry out audits,
+        including inspections, itself or through an auditor bound to confidentiality.
+        Inspections must be announced with reasonable notice, as a rule 14 days, take place
+        during normal business hours and must not disrupt operations disproportionately.
+        Evidence is primarily provided through written information and documentation.
       </p>
 
-      <h2>7. Pflichten des Auftraggebers</h2>
+      <h2>7. Obligations of the Controller</h2>
       <p>
-        Der Auftraggeber ist für die Rechtmäßigkeit der Verarbeitung verantwortlich,
-        insbesondere für eine tragfähige Rechtsgrundlage, gegebenenfalls erforderliche
-        Einwilligungen (auch nach § 25 TDDDG) und die Information seiner Besucher. Er
-        informiert den Auftragnehmer unverzüglich, wenn er Fehler oder Unregelmäßigkeiten
-        bei der Verarbeitung feststellt.
+        The Controller is responsible for the lawfulness of the processing, in particular for
+        a valid legal basis, any consent that may be required (including under Section 25 of
+        the German TDDDG) and for informing its visitors. It informs the Processor without
+        undue delay if it detects errors or irregularities in the processing.
       </p>
 
-      <h2>8. Löschung und Rückgabe</h2>
+      <h2>8. Deletion and return</h2>
       <p>
-        Während der Vertragslaufzeit werden Analysedaten entsprechend der für den
-        gebuchten Tarif geltenden Aufbewahrungsdauer gespeichert und danach automatisch
-        gelöscht. Der Auftraggeber kann Daten jederzeit über die Plattform exportieren und
-        einzelne Besucher oder ganze Websites löschen.
+        During the term of the agreement, analytics data is stored for the retention period
+        that applies to the booked plan and is then deleted automatically. The Controller can
+        export data via the platform at any time and delete individual visitors or entire
+        websites.
       </p>
       <p>
-        Nach Vertragsende löscht der Auftragnehmer sämtliche im Auftrag verarbeiteten
-        Daten innerhalb von 90 Tagen, sofern keine Pflicht zur Speicherung nach dem Recht
-        der Union oder eines Mitgliedstaats besteht. Bis zur Löschung kann der
-        Auftraggeber einen Export verlangen.
-      </p>
-
-      <h2>9. Haftung</h2>
-      <p>
-        Für die Haftung gilt Art. 82 DSGVO. Im Übrigen gelten die Haftungsregeln der{" "}
-        <a href="/terms">AGB</a>.
+        After the agreement ends, the Processor deletes all data processed on behalf of the
+        Controller within 90 days, unless Union or Member State law requires storage of the
+        data. Until deletion, the Controller may request an export.
       </p>
 
-      <h2>10. Schlussbestimmungen</h2>
+      <h2>9. Liability</h2>
       <p>
-        Änderungen dieses Vertrags teilt der Auftragnehmer mindestens 30 Tage vor
-        Inkrafttreten per E-Mail mit; es gilt das Verfahren aus Ziffer 11 der AGB. Sollte
-        eine Bestimmung unwirksam sein, bleibt der Vertrag im Übrigen wirksam. Es gilt
-        deutsches Recht.
+        Liability is governed by Art. 82 GDPR. Otherwise, the liability provisions of the{" "}
+        <a href="/terms">Terms of Service</a> apply.
       </p>
 
-      <h2>Anlage 1: Unterauftragsverarbeiter</h2>
+      <h2>10. Final provisions</h2>
+      <p>
+        The Processor announces changes to this agreement by email at least 30 days before
+        they take effect; the procedure under Section 11 of the Terms of Service applies.
+        Should any provision be invalid, the remainder of the agreement remains valid. German
+        law applies.
+      </p>
+
+      <h2>Annex 1: Sub-processors</h2>
       <ul>
         <li>
-          <strong>ZAP-Hosting GmbH &amp; Co. KG</strong> — Server-Hosting der API, der
-          Datenbank und der Verarbeitung der Analysedaten sowie Speicherung der Backups
-          (Deutschland)
+          <strong>ZAP-Hosting GmbH &amp; Co. KG</strong> — server hosting of the API, the
+          database and the processing of analytics data, as well as storage of backups
+          (Germany)
         </li>
         <li>
-          <strong>Functional Software, Inc. (Sentry)</strong> — Fehlerüberwachung des
-          Dashboards (technische Fehlerberichte, Speicherung in der EU-Region des
-          Anbieters; ohne Session Replay und ohne Weiterleitung von Konsolenausgaben;
-          Übermittlung in die USA auf Grundlage des EU-US Data Privacy Framework und von
-          Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO)
+          <strong>Functional Software, Inc. (Sentry)</strong> — error monitoring of the
+          dashboard (technical error reports, stored in the provider’s EU region; without
+          Session Replay and without forwarding console output; transfer to the USA based on
+          the EU-US Data Privacy Framework and standard contractual clauses under
+          Art. 46(2)(c) GDPR)
         </li>
       </ul>
       <p>
-        Die Standortbestimmung erfolgt mit einer lokal gespeicherten GeoLite2-Datenbank;
-        an MaxMind werden keine Daten übermittelt. Zahlungs- und E-Mail-Dienstleister
-        (Stripe, Resend) verarbeiten nur Kontodaten des Auftraggebers, keine Besucherdaten,
-        und sind in der <a href="/privacy">Datenschutzerklärung</a> beschrieben.
+        Location lookup uses a locally stored GeoLite2 database; no data is transmitted to
+        MaxMind. Payment and email providers (Stripe, Resend) only process the Controller’s
+        account data, not visitor data, and are described in the{" "}
+        <a href="/privacy">Privacy Policy</a>.
       </p>
 
-      <h2>Anlage 2: Technische und organisatorische Maßnahmen</h2>
+      <h2>Annex 2: Technical and organisational measures</h2>
 
-      <h3>Vertraulichkeit</h3>
+      <h3>Confidentiality</h3>
       <ul>
         <li>
-          Server in einem Rechenzentrum in Deutschland; physischer Zutritt durch den
-          Hosting-Anbieter geregelt
+          Servers in a data centre in Germany; physical access controlled by the hosting
+          provider
+        </li>
+        <li>Administrative server access only for the Processor, via SSH key</li>
+        <li>
+          Access to the platform with a password (stored hashed), optional two-factor
+          authentication (TOTP) and passkeys
         </li>
         <li>
-          Administrativer Serverzugang nur für den Auftragnehmer, per SSH-Schlüssel
+          Roles and permissions per organisation; data of different customers is logically
+          separated by organisation and website
         </li>
         <li>
-          Zugang zur Plattform mit Passwort (gehasht gespeichert), optional
-          Zwei-Faktor-Authentifizierung (TOTP) und Passkeys
-        </li>
-        <li>
-          Rollen und Berechtigungen pro Organisation; Daten verschiedener Kunden sind
-          logisch nach Organisation und Website getrennt
-        </li>
-        <li>
-          Keine Cookies und keine dauerhafte Speicherung von Kennungen auf den Endgeräten
-          der Besucher; IP-Adressen werden nicht im Klartext gespeichert
+          No cookies and no persistent storage of identifiers on visitors’ devices; IP
+          addresses are not stored in plain text
         </li>
       </ul>
 
-      <h3>Integrität</h3>
+      <h3>Integrity</h3>
       <ul>
-        <li>Übertragung zwischen Browser, App, API und Dashboard ausschließlich per TLS</li>
-        <li>Protokollierung von Verwaltungsaktionen in Audit-Logs</li>
+        <li>Transmission between browser, app, API and dashboard exclusively via TLS</li>
+        <li>Administrative actions are recorded in audit logs</li>
       </ul>
 
-      <h3>Verfügbarkeit und Belastbarkeit</h3>
+      <h3>Availability and resilience</h3>
       <ul>
         <li>
-          Überwachung von Diensten, Logs und Fehlern mit selbst betriebenen Werkzeugen
-          (Grafana) auf eigenen Servern
+          Monitoring of services, logs and errors with self-hosted tools (Grafana) on our own
+          servers
         </li>
-        <li>Pufferung eingehender Ereignisse in einer Warteschlange bei Lastspitzen</li>
-        <li>Regelmäßige Backups beim Hosting-Anbieter in Deutschland</li>
+        <li>Buffering of incoming events in a queue during load peaks</li>
+        <li>Regular backups at the hosting provider in Germany</li>
       </ul>
 
-      <h3>Verfahren zur regelmäßigen Überprüfung</h3>
+      <h3>Procedures for regular review</h3>
       <ul>
-        <li>Zugriffslogs werden nach spätestens 30 Tagen gelöscht</li>
-        <li>Automatische Löschung von Analysedaten nach Ablauf der Aufbewahrungsdauer</li>
-        <li>Überprüfung dieser Maßnahmen bei Änderungen der Infrastruktur</li>
+        <li>Access logs are deleted after 30 days at the latest</li>
+        <li>Automatic deletion of analytics data after the retention period expires</li>
+        <li>Review of these measures whenever the infrastructure changes</li>
       </ul>
     </LegalLayout>
   );
