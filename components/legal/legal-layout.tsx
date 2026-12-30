@@ -38,6 +38,7 @@ export function LegalLayout({ title, lastUpdated, children }: LegalLayoutProps) 
             <Link href="/imprint" className="transition-colors hover:text-foreground">Imprint</Link>
             <Link href="/privacy" className="transition-colors hover:text-foreground">Privacy Policy</Link>
             <Link href="/terms" className="transition-colors hover:text-foreground">Terms of Service</Link>
+            <Link href="/dpa" className="transition-colors hover:text-foreground">DPA (AVV)</Link>
           </div>
         </div>
       </main>
