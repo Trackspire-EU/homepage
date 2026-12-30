@@ -13,8 +13,7 @@ const footerLinks = {
   Developers: [
     { name: "Documentation", href: "https://docs.trackspire.eu", external: true },
     { name: "API Reference", href: "https://docs.trackspire.eu/api/getting-started", external: true },
-    { name: "Self-Hosting", href: "https://docs.trackspire.eu/docs/self-hosting/docker", external: true },
-    { name: "GitHub", href: "https://github.com/trackspire", external: true },
+    { name: "GitHub", href: "https://github.com/Trackspire-EU", external: true },
   ],
   Company: [
     { name: "About", href: "#" },
@@ -31,7 +30,7 @@ const footerLinks = {
 };
 
 const socialLinks = [
-  { name: "GitHub", href: "https://github.com/trackspire" },
+  { name: "GitHub", href: "https://github.com/Trackspire-EU" },
   { name: "X/Twitter", href: "#" },
 ];
 

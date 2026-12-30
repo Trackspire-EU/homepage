@@ -176,7 +176,7 @@ export function HeroSection() {
         >
           <span className="inline-flex items-center gap-3 text-sm font-mono text-white/60">
             <span className="w-8 h-px bg-white/30" />
-            Open Source · Privacy-First · Made in the EU
+            Privacy-First · Cookie-Free · Made in the EU
           </span>
         </div>
 
@@ -246,7 +246,7 @@ export function HeroSection() {
       >
         <div className="max-w-[1400px] mx-auto flex items-start gap-10 lg:gap-20">
           {[
-            { value: "< 2 KB", label: "script size, gzipped" },
+            { value: "< 9 KB", label: "script size, gzipped" },
             { value: "0 cookies", label: "no persistent identifiers" },
             { value: "< 10 ms", label: "avg tracking overhead" },
           ].map((stat) => (

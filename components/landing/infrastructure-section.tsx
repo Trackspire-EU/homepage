@@ -3,8 +3,8 @@
 import { useEffect, useState, useRef } from "react";
 
 const highlights = [
-  { value: "100%", label: "EU hosting", description: "Servers located in Germany." },
-  { value: "0", label: "Third-country transfers", description: "Analytics data stays in the EU." },
+  { value: "100%", label: "EU data storage", description: "Analytics data stored on servers in Germany." },
+  { value: "0", label: "Raw IP addresses stored", description: "IPs are only used briefly and never kept in plain text." },
 ];
 
 export function InfrastructureSection() {
@@ -46,8 +46,9 @@ export function InfrastructureSection() {
           <p className={`mt-8 text-xl text-muted-foreground leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
-            Trackspire runs on servers in Germany. Prefer full control? Self-host it
-            with Docker Compose on your own infrastructure.
+            Your analytics data is stored on servers in Germany. Requests reach us through
+            Cloudflare&apos;s network; every sub-processor is listed in our{" "}
+            <a href="/dpa" className="underline underline-offset-4">DPA</a>.
           </p>
         </div>
 

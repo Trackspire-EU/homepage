@@ -36,24 +36,6 @@ const plans = [
     ctaHref: "https://app.trackspire.eu/register",
     highlight: true,
   },
-  {
-    name: "Self-Hosted",
-    description: "Full control on your own infrastructure",
-    price: { monthly: null, annual: null },
-    features: [
-      "Unlimited events",
-      "Unlimited sites",
-      "Unlimited retention",
-      "Docker Compose setup",
-      "Full source access",
-      "Community support",
-      "100% data ownership",
-      "No vendor lock-in",
-    ],
-    cta: "View on GitHub",
-    ctaHref: "https://github.com/trackspire",
-    highlight: false,
-  },
 ];
 
 export function PricingSection() {
@@ -127,7 +109,7 @@ export function PricingSection() {
 
         {/* Pricing cards - Horizontal layout with overlap */}
         <div className="relative">
-          <div className="grid lg:grid-cols-3 gap-4 lg:gap-0">
+          <div className="grid lg:grid-cols-2 gap-4 lg:gap-0">
             {plans.map((plan, index) => (
               <div
                 key={plan.name}

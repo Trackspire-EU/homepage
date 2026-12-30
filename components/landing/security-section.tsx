@@ -12,8 +12,8 @@ const securityFeatures = [
   },
   {
     icon: Shield,
-    title: "IP anonymization",
-    description: "IP addresses hashed and discarded before storage.",
+    title: "No raw IP addresses",
+    description: "IP addresses are never stored in plain text. If you turn on IP collection, only a hash with a daily rotating salt is kept.",
     image: "/images/encrypted.jpg",
   },
   {
@@ -25,7 +25,7 @@ const securityFeatures = [
   {
     icon: Globe,
     title: "EU data residency",
-    description: "All data stored on servers in Germany.",
+    description: "Analytics data stored on servers in Germany.",
     image: "/images/permissions.jpg",
   },
 ];
