@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Datenschutzerklärung" lastUpdated="Oktober 2026">
+    <LegalLayout title="Datenschutzerklärung" lastUpdated="Dezember 2026">
       <h2>1. Verantwortlicher</h2>
       <p>
         Luka Dev Studio, Inh. Luka Liebenthal<br />
@@ -34,7 +34,9 @@ export default function PrivacyPage() {
         Koordinaten auf Basis der IP-Adresse) sowie Ladezeiten und Web Vitals. Der Standort
         wird auf unseren eigenen Servern anhand einer lokal gespeicherten Geodatenbank
         (GeoLite2 von MaxMind) ermittelt; die IP-Adresse wird dafür nicht an Dritte
-        übermittelt. Die IP-Adresse wird nicht im Klartext
+        übermittelt. Anfragen an unsere API laufen über das Content-Delivery-Netzwerk von
+        Cloudflare (siehe Abschnitt 4), das die Verbindung entgegennimmt und an unsere Server
+        weiterleitet. Die IP-Adresse wird nicht im Klartext
         gespeichert: Zur Wiedererkennung innerhalb eines Tages wird aus IP-Adresse und
         User-Agent ein täglich wechselnder Hash gebildet. Es werden keine Cookies gesetzt.
         Die Verarbeitung erfolgt im Auftrag unserer Kunden; diese sind die
@@ -80,14 +82,25 @@ export default function PrivacyPage() {
         erfasst aufgerufene Seiten, Referrer, Browser, Betriebssystem, Gerätetyp,
         Bildschirmgröße und das Land des Besuchers. Es werden keine Cookies gesetzt und
         keine Informationen auf Ihrem Endgerät gespeichert oder ausgelesen. IP-Adressen
-        werden nicht im Klartext gespeichert. Die Daten werden ausschließlich auf unseren
-        Servern in Deutschland verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO;
+        werden nicht im Klartext gespeichert. Die Daten werden auf unseren Servern in
+        Deutschland gespeichert; die Anfragen laufen dabei über Cloudflare (siehe
+        Abschnitt 4). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO;
         unser berechtigtes Interesse liegt in der statistischen Auswertung der Nutzung
         unseres Angebots. Sie können der Verarbeitung jederzeit widersprechen (siehe
         Abschnitt 6).
       </p>
 
-      <h3>2.7 Kontaktaufnahme</h3>
+      <h3>2.7 Hosting des Dashboards</h3>
+      <p>
+        Das Dashboard unter app.trackspire.eu wird über Vercel Inc. ausgeliefert. Beim Aufruf
+        verarbeitet Vercel technisch notwendige Verbindungsdaten (insbesondere IP-Adresse,
+        User-Agent, Zeitpunkt und aufgerufene URL). Die Analysedaten selbst lädt das Dashboard
+        direkt von unserer API; sie werden nicht bei Vercel gespeichert. Rechtsgrundlage ist
+        Art. 6 Abs. 1 lit. b DSGVO, für Aufrufe öffentlich geteilter Dashboards Art. 6 Abs. 1
+        lit. f DSGVO.
+      </p>
+
+      <h3>2.8 Kontaktaufnahme</h3>
       <p>
         Wenn Sie uns per E-Mail kontaktieren, speichern wir Ihre Angaben zur Bearbeitung
         der Anfrage und für Anschlussfragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b oder
@@ -120,6 +133,19 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>ZAP-Hosting GmbH &amp; Co. KG</strong> — Server-Hosting (Deutschland)
+        </li>
+        <li>
+          <strong>Cloudflare, Inc.</strong> — Content-Delivery-Netzwerk und Schutz vor
+          Angriffen für api.trackspire.eu und diese Website. Alle Anfragen, einschließlich
+          der Tracking-Anfragen von den Websites unserer Kunden, laufen mit IP-Adresse und
+          User-Agent über Cloudflare und werden im jeweils nächstgelegenen Rechenzentrum
+          verarbeitet, das auch außerhalb der EU liegen kann (USA; EU-US Data Privacy
+          Framework und Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO)
+        </li>
+        <li>
+          <strong>Vercel Inc.</strong> — Hosting und Auslieferung des Dashboards
+          (USA; EU-US Data Privacy Framework und Standardvertragsklauseln gemäß
+          Art. 46 Abs. 2 lit. c DSGVO)
         </li>
         <li>
           <strong>Functional Software, Inc. (Sentry)</strong> — Fehlerüberwachung des
