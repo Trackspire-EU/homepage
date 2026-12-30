@@ -1,8 +1,13 @@
 import { LegalLayout } from "@/components/legal/legal-layout";
+import {
+  PRIVACY_POLICY_TEXT_DE,
+  PRIVACY_POLICY_TEXT_EN,
+  PrivacyPolicySnippet,
+} from "@/components/legal/privacy-policy-snippet";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Data Processing Agreement (DPA) — Trackspire",
+  title: "Data Processing Agreement (DPA)",
   description:
     "Data processing agreement under Art. 28 GDPR between Trackspire and its customers.",
   robots: { index: false },
@@ -15,6 +20,15 @@ export default function DpaPage() {
       lastUpdated="December 2026"
       lastUpdatedLabel="Last updated"
     >
+      <div className="mb-8 rounded-lg border border-foreground/10 bg-foreground/[0.03] px-4 py-3">
+        <p className="!mb-0 text-foreground">
+          <strong>Using Trackspire on your site?</strong> You don’t need to publish this
+          agreement.{" "}
+          <a href="#privacy-policy-text">Copy our privacy policy text</a> for your own
+          privacy policy instead.
+        </p>
+      </div>
+
       <p>
         Agreement on the processing of personal data on behalf of a controller under
         Art. 28(3) GDPR between the customer as controller (hereinafter the “Controller”)
@@ -269,6 +283,26 @@ export default function DpaPage() {
         <li>Automatic deletion of analytics data after the retention period expires</li>
         <li>Review of these measures whenever the infrastructure changes</li>
       </ul>
+
+      <h2 id="privacy-policy-text" className="scroll-mt-24">
+        Privacy policy text for your website
+      </h2>
+      <p>
+        This agreement applies automatically with the Terms of Service. You don’t need to
+        publish it; keep it with your records (e.g. your record of processing activities).
+        What belongs in your own privacy policy is a short section on Trackspire. Copy the
+        text below and replace the placeholders in square brackets.
+      </p>
+      <div className="space-y-4">
+        <PrivacyPolicySnippet label="Deutsch" text={PRIVACY_POLICY_TEXT_DE} />
+        <PrivacyPolicySnippet label="English" text={PRIVACY_POLICY_TEXT_EN} />
+      </div>
+      <p className="mt-4">
+        If you enable custom events, user IDs, heatmaps or IP collection, extend the text
+        accordingly. Wenn Sie Custom Events, User-IDs, Heatmaps oder die IP-Erfassung
+        aktivieren, ergänzen Sie den Text entsprechend.
+      </p>
+      <p>Not legal advice. / Kein Rechtsrat.</p>
     </LegalLayout>
   );
 }

@@ -25,6 +25,7 @@ const footerLinks = {
     { name: "Privacy Policy", href: "/privacy" },
     { name: "Terms of Service", href: "/terms" },
     { name: "Data Processing Agreement", href: "/dpa" },
+    { name: "Privacy policy text", href: "/dpa#privacy-policy-text" },
     { name: "Imprint", href: "/imprint" },
   ],
 };
