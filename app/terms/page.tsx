@@ -139,8 +139,9 @@ export default function TermsPage() {
         Der Kunde ist für die ordnungsgemäße Einbindung des Tracking-Scripts auf seinen
         Websites sowie für die Information seiner eigenen Nutzer nach der DSGVO
         verantwortlich. Der Anbieter verarbeitet die über das Tracking-Script erfassten
-        Daten als Auftragsverarbeiter gemäß Art. 28 DSGVO. Ein
-        Auftragsverarbeitungsvertrag (AVV) kann auf Anfrage abgeschlossen werden.
+        Daten als Auftragsverarbeiter gemäß Art. 28 DSGVO. Der{" "}
+        <a href="/dpa">Auftragsverarbeitungsvertrag (AVV, englischsprachig)</a> ist Bestandteil dieses
+        Vertrags.
         Einzelheiten zur Verarbeitung eigener Daten des Anbieters finden sich in der{" "}
         <a href="/privacy">Datenschutzerklärung</a>.
       </p>
